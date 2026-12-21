@@ -13,7 +13,7 @@ permissions:
 jobs:
   maven:
     name: Maven
-    uses: metio/ci/.github/workflows/maven.yml@ca68d4ecc3737498d4c1dba01bc18d92ecf5f627 # 2026.12.6061309
+    uses: metio/ci/.github/workflows/maven.yml@c8699299837fbe7be422339fe769faac5d42f9bf # 2026.12.21081452
   github-actions:
     name: github-actions
     runs-on: ubuntu-latest
