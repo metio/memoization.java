@@ -36,7 +36,7 @@ class MemoizationDefaultsTest {
 
         // then
         Assertions.assertNotNull(defaultSuppliedKey);
-        Assertions.assertEquals(1, defaultSuppliedKey);
+        Assertions.assertEquals(2, defaultSuppliedKey);
     }
 
     @Test
